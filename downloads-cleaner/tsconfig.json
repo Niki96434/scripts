@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "esnext",
+    "noEmit": true,
+    "noImplicitAny": true,
+    "erasableSyntaxOnly": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "removeComments": true,
+    "verbatimModuleSyntax": true,
+    "types": ["node"]
+  },
+    "include": ["src/*"]
+}

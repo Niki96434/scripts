@@ -1,0 +1,19 @@
+{
+  "name": "downloads-cleaner",
+  "version": "1.0.0",
+  "description": "В эту очистку входит: - Сжимать файлы дольше 30 дней в архив - Если архивам больше полугода, они удаляются без возможности восстановления",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit",
+    "dev": "node ./src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
